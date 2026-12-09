@@ -3,3 +3,5 @@
 .terraform/
 crash.log
 *.tfvars
+terraform-key
+*.pem
